@@ -89,13 +89,13 @@ Here are some areas where I enjoy turning ideas into working implementations.
 
 \<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Ayushjain2105&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Ayushjain2105\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ayushjain2105&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Ayushjain2105\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 
 \<br/>
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true)" />
+\<img width="70%" src="[https://streak-stats.demolab.com?user=Ayushjain2105&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Ayushjain2105\&theme=tokyonight\&hide_border=true)" />
 
 \</div>
 
@@ -105,7 +105,7 @@ Here are some areas where I enjoy turning ideas into working implementations.
 
 \<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&row=1)" />
+\<img src="[https://github-profile-trophy.vercel.app/?username=Ayushjain2105&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1](https://github-profile-trophy.vercel.app/?username=Ayushjain2105\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&row=1)" />
 
 \</div>
 
@@ -115,7 +115,7 @@ Here are some areas where I enjoy turning ideas into working implementations.
 
 \<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake animation" />
+\<img src="[https://raw.githubusercontent.com/Ayushjain2105/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Ayushjain2105/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake animation" />
 
 \</div>
 
@@ -125,13 +125,11 @@ Here are some areas where I enjoy turning ideas into working implementations.
 
 \<div align="center">
 
-\<a href="YOUR_LINKEDIN_URL">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+\<a href="[https://linkedin.com/in/ayush-jain-b819b0294](https://linkedin.com/in/ayush-jain-b819b0294)">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
 
-\<a href="YOUR_EMAIL_MAILTO_LINK">   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+\<a href="aj40025012\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
 
-\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+\<a href="[https://github.com/Ayushjain2105](https://github.com/Ayushjain2105)">   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
 
 \<br/>\<br/>
 
